@@ -20,7 +20,7 @@ export function PortfolioCard({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
-        alt={item.title}
+        alt={`Imagem ilustrativa: ${item.title}`}
         loading={priority ? "eager" : "lazy"}
         onError={() => {
           if (failed) return;
@@ -29,6 +29,9 @@ export function PortfolioCard({
         }}
         className="h-56 w-full object-cover transition-transform duration-700 group-hover:scale-[1.04] md:h-64"
       />
+      <span className="absolute left-3 top-3 rounded-[3px] bg-ink/70 px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-paper backdrop-blur">
+        Ilustrativa
+      </span>
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent" />
       <figcaption className="absolute inset-x-0 bottom-0 p-3">
         <p className="font-display text-lg uppercase leading-tight text-paper">{item.title}</p>

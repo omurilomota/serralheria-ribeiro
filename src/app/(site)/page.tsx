@@ -42,7 +42,7 @@ export default async function HomePage() {
           <div className="relative">
             <Image
               src="https://images.pexels.com/photos/12870099/pexels-photo-12870099.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1200"
-              alt="Portão de aço da Serralheria Ribeiro"
+              alt="Portão de aço em oficina — foto ilustrativa de banco de imagem"
               width={960}
               height={720}
               priority

@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     title: "Serralheria Ribeiro | Do portão a calha, tudo em um só lugar",
     description:
       "Portões, grades, estruturas metálicas, carretas, calhas e rufos em Junqueirópolis - SP. Medição, fabricação e instalação com equipe própria.",
-    images: [{ url: "https://images.pexels.com/photos/12870099/pexels-photo-12870099.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200", width: 1200, height: 630, alt: "Portão de aço da Serralheria Ribeiro" }],
+    images: [{ url: "https://images.pexels.com/photos/12870099/pexels-photo-12870099.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200", width: 1200, height: 630, alt: "Portão de aço em oficina — foto ilustrativa de banco de imagem" }],
   },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false },
   alternates: { canonical: "/" },
 };
 

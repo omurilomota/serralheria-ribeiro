@@ -191,7 +191,9 @@ const effectiveUnits = dontKnowMeasure ? 1 : unitsValue;
             Novo
           </button>
         </div>
-        <p className="mt-3 text-[0.72rem] text-muted">Valor de referência. Confirmamos na medição.</p>
+        <p className="mt-3 text-[0.72rem] text-muted">
+          Estimativa automática — o valor final é confirmado após visita técnica e medição.
+        </p>
       </div>
     );
   }
@@ -313,9 +315,14 @@ const effectiveUnits = dontKnowMeasure ? 1 : unitsValue;
               </p>
             )}
             {estimate && estimate.minCents > 0 && (
-              <p className="font-display text-2xl text-brand-dark">
-                {formatBRLRange(estimate.minCents, estimate.maxCents)}
-              </p>
+              <div>
+                <p className="font-display text-2xl text-brand-dark">
+                  {formatBRLRange(estimate.minCents, estimate.maxCents)}
+                </p>
+                <p className="mt-1 text-[0.72rem] text-muted">
+                  Estimativa automática — o valor final é confirmado após visita técnica e medição.
+                </p>
+              </div>
             )}
           </div>
         )}
